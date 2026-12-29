@@ -1,0 +1,63 @@
+<template>
+
+    <lightning-card title="Offer Tracker">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-input
+                label="Property Record ID"
+                value={propertyId}
+                onchange={handlePropertyChange}>
+            </lightning-input>
+
+            <lightning-button
+                label="Load Offers"
+                variant="brand"
+                onclick={loadOffers}
+                class="slds-m-top_medium">
+            </lightning-button>
+
+            <template
+                for:each={offers}
+                for:item="offer">
+
+                <div
+                    key={offer.Id}
+                    class="slds-box slds-m-top_medium">
+
+                    <p>
+                        Buyer: {offer.Buyer__r.Name}
+                    </p>
+
+                    <p>
+                        Amount: ₹ {offer.Offer_Amount__c}
+                    </p>
+
+                    <p>
+                        Status: {offer.Status__c}
+                    </p>
+
+                    <lightning-button
+                        label="Accept"
+                        variant="success"
+                        data-id={offer.Id}
+                        onclick={handleAccept}>
+                    </lightning-button>
+
+                    <lightning-button
+                        label="Reject"
+                        variant="destructive"
+                        data-id={offer.Id}
+                        onclick={handleReject}
+                        class="slds-m-left_small">
+                    </lightning-button>
+
+                </div>
+
+            </template>
+
+        </div>
+
+    </lightning-card>
+
+</template>

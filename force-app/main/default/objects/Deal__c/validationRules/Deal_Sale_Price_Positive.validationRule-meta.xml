@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deal_Sale_Price_Positive</fullName>
+    <active>true</active>
+    <errorConditionFormula>Sale_Price__c &lt;= 0</errorConditionFormula>
+    <errorMessage>Sale price must be greater than zero.</errorMessage>
+</ValidationRule>

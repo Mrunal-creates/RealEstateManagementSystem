@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>Real Estate Management System for managing properties, buyers, visits, offers, deals, agents and payment milestones.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Real Estate Management System</label>
+    <navType>Standard</navType>
+    <tabs>Property__c</tabs>
+    <tabs>Buyer__c</tabs>
+    <tabs>Property_Visit__c</tabs>
+    <tabs>Offer__c</tabs>
+    <tabs>Deal__c</tabs>
+    <tabs>Payment_Milestone__c</tabs>
+    <tabs>Agent__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <tabs>Property_Listing_Page</tabs>
+    <tabs>Agent_Dashboard</tabs>
+    <tabs>Offer_Management</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Real_Estate_Management_System_UtilityBar</utilityBar>
+</CustomApplication>

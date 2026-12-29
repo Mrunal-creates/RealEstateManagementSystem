@@ -1,0 +1,38 @@
+<template>
+
+    <lightning-card title="Available Properties">
+
+        <div class="slds-p-around_medium">
+
+            <c-property-search-filter
+                onfilterchanged={handleFilterChanged}>
+            </c-property-search-filter>
+
+            <div class="slds-grid slds-wrap">
+
+                <template
+                    for:each={properties}
+                    for:item="property">
+
+                    <div
+                        key={property.Id}
+                        class="slds-col slds-size_1-of-1
+                               slds-medium-size_1-of-2
+                               slds-large-size_1-of-3
+                               slds-p-around_small">
+
+                        <c-property-card
+                            property={property}>
+                        </c-property-card>
+
+                    </div>
+
+                </template>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>

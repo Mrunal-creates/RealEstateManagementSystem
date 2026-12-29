@@ -1,0 +1,59 @@
+<template>
+
+    <lightning-card title="Agent Performance Dashboard">
+
+        <div class="slds-grid slds-wrap slds-p-around_medium">
+
+            <div class="slds-col slds-size_1-of-2 slds-p-around_small">
+
+                <lightning-card title="Total Deals">
+
+                    <p class="slds-p-around_medium">
+                        {dashboard.totalDeals}
+                    </p>
+
+                </lightning-card>
+
+            </div>
+
+            <div class="slds-col slds-size_1-of-2 slds-p-around_small">
+
+                <lightning-card title="Total Revenue">
+
+                    <p class="slds-p-around_medium">
+                        ₹ {dashboard.totalRevenue}
+                    </p>
+
+                </lightning-card>
+
+            </div>
+
+            <div class="slds-col slds-size_1-of-2 slds-p-around_small">
+
+                <lightning-card title="Total Commission">
+
+                    <p class="slds-p-around_medium">
+                        ₹ {dashboard.totalCommission}
+                    </p>
+
+                </lightning-card>
+
+            </div>
+
+            <div class="slds-col slds-size_1-of-2 slds-p-around_small">
+
+                <lightning-card title="Total Visits">
+
+                    <p class="slds-p-around_medium">
+                        {dashboard.totalVisits}
+                    </p>
+
+                </lightning-card>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+
+</template>

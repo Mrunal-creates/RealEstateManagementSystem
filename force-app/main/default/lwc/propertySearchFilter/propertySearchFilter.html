@@ -1,0 +1,45 @@
+<template>
+
+    <lightning-card title="Search Properties">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-input
+                label="Area"
+                value={area}
+                onchange={handleAreaChange}
+            ></lightning-input>
+
+            <lightning-combobox
+                label="Property Type"
+                value={propertyType}
+                options={typeOptions}
+                onchange={handleTypeChange}
+            ></lightning-combobox>
+
+            <lightning-input
+                type="number"
+                label="Minimum Price"
+                value={minPrice}
+                onchange={handleMinChange}
+            ></lightning-input>
+
+            <lightning-input
+                type="number"
+                label="Maximum Price"
+                value={maxPrice}
+                onchange={handleMaxChange}
+            ></lightning-input>
+
+            <lightning-button
+                label="Apply Filters"
+                variant="brand"
+                onclick={applyFilters}
+                class="slds-m-top_medium"
+            ></lightning-button>
+
+        </div>
+
+    </lightning-card>
+
+</template>
